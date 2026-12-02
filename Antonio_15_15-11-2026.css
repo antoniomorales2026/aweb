@@ -1,0 +1,93 @@
+/*
+    Los Formularios CSS
+    Noviembre 2026, Antonio Morales
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial,sans-serif;
+    background-color: #f0f4f9;
+    padding: 20px;
+}
+form, section, h1 {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+h1 {
+    background-color: #1a253a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 22px;
+} 
+fieldset {
+    background-color: white;
+    border: 1px solid #dcdfe4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+legend {
+    background-color: #1a73e8;
+    color: white;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+fieldset > p {
+    width: 48%;
+    margin-bottom: 10px;
+}
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 4px; 
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+input[type="submit"], button {
+    background-color: #1a73e8;
+    color: white;
+    width: auto;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input[type="reset"] {
+    background-color: #e2e8f0;
+    color: black;
+    width: auto;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+section {
+    background-color: white;
+    border: 1px solid #dcdfe4;
+    border-radius: 8px;
+    padding: 20px;
+}
+hr {
+    display: none;
+}
+footer{
+    text-align: center;
+}

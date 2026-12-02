@@ -1,0 +1,76 @@
+/*
+     Carrusel de Imágenes CSS
+    Octubre 2026, Antonio Morales
+*/
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background-image: linear-gradient(to bottom, #111111, #2c3e50);
+}
+
+section {
+    display: flex;
+    height: 210px;
+    cursor: not-allowed;
+}
+
+section img {
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: 0.8;
+    transition: 4s ease;
+}
+
+section img:first-child´ {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+section img:first-child´ {
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+section img:hover {
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+}
+
+h1 {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: orange;
+    margin: 1rem auto 1 rem auto;
+    cursor: crosshair;
+    text-align: center;
+}
+
+p {
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    cursor: url(./cursores/cursor\ \(5\).cur), auto;
+    margin: 1rem auto 3rem auto;
+    text-align: justify;
+}
+
+.Juegos {
+    text-align: center;
+    margin: 1rem auto 1rem auto;
+}

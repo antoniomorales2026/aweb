@@ -1,0 +1,53 @@
+/*
+     Fuentes de Texto CSS
+    Octubre 2026, Antonio Morales
+*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "gtaFuente";
+    src: url(./Fuentes/PlaywriteAUSAGuides-Regular.ttf);
+}
+body{
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+h1{
+    color: orange;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+h2{
+    color: #074bf6;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+hr{
+    margin: 15px 0px;
+}
+.parrafo{
+    font-family:Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.parrafo2 {
+    font-family: 'Press Start 2P',cursive;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #444444;
+}
+.parrafo3{
+    font-family: "gtaFuente", sans-serif;
+    font-size: 22px;
+    color: #222222;
+}
+.parrafo4{
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}

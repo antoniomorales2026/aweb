@@ -1,0 +1,91 @@
+/*
+     Vídeos y Audio CSS
+    Octubre 2026, Antonio Morales
+*/
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ebee;
+    font-size: 1.6rem;
+    color: #333333;
+}
+
+.contenedor {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+header {
+    background-color: white;
+    text-align: center;
+    border: solid 2px black;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+h1 {
+    color: orange;
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.6rem;
+    color: #555555;
+}
+
+.tarjeta {
+    background-color: white;
+    border: solid 1px #cccccc;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    color: #333333;
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid orange;
+    padding-bottom: 0.5rem;
+}
+
+.tarjeta p {
+    font-size: 1.6rem;
+    color: #555555;
+    margin-bottom: 1.2rem;
+}
+
+audio {
+    width: 100%;
+}
+
+video {
+    display: block;
+    border: solid 2px black;
+    border-radius: 0.8rem;
+    background-color: black;
+}
+
+iframe {
+    display: block;
+    border: solid 2px black;
+    border-radius: 0.8rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #666666;
+    font-size: 1.4rem;
+}

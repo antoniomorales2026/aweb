@@ -1,0 +1,62 @@
+/*
+    PseudoClases y Columnas CSS
+    Noviembre 2026, Antonio Morales
+*/
+* {
+    box-sizing: border-box;
+}
+
+*::selection {
+    background-color: red;
+    color: white;
+}
+
+main {
+    background-image: linear-gradient(to bottom, #a8e6cf, #ffffff);
+    padding: 25px;
+    margin: 10px;
+    border: 1px solid #7bc8a4;
+    border-radius: 25px;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+#titulo2 {
+    color: #2c3e50;
+    text-transform: lowercase;
+}
+
+#titulo2::before,
+#titulo2::after {
+    content: "''";
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 0 4px;
+}
+
+article {
+    font-size: 1.5em;
+    text-align: justify;
+    column-count: 3;
+    column-gap: 2em;
+    column-rule: 3px solid brown;
+    margin-top: 50px;
+}
+
+article p {
+    margin-bottom: 15px;
+}
+
+p::first-letter {
+    font-size: 3em;
+    color: brown;
+}
+
+p::first-line {
+    color: green;
+}

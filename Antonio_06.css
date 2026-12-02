@@ -1,0 +1,146 @@
+/*
+     Los Menús
+    Octubre 2026, Antonio Morales
+*/
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: orange;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.menu-horizontal {
+    background-color: #333333;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu-horizontal a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.menu-horizontal a:hover {
+    background-color: orange;
+    color: black;
+}
+
+.contenedor-principal {
+    overflow: hidden;
+    margin-bottom: 40px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.menu-vertical {
+    float: left;
+    width: 25px;
+    background-color: #e6ebed;
+    padding: 10px;
+}
+
+.menu-vertical h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.menu-vertical a {
+    display: block;
+    background-color: #ffffff;
+    color: #333333;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 6px;
+    border-left: 4px solid orange;
+}
+
+.menu-vertical a:hover {
+    background-color: #d0e4fe;
+}
+
+.contenido {
+    float: right;
+    width: 70%;
+    padding: 10px;
+}
+
+footer {
+    clear: both;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 3px solid orange;
+}
+
+.seccion-footer {
+    margin-bottom: 25px;
+}
+
+.seccion-footer h3 {
+    margin-bottom: 10px;
+    color: orange;
+}
+
+.menu-flexbox {
+    display: flex;
+    justify-content: space-between;
+    background-color: #2a2a2a;
+    padding: 10px;
+}
+
+.menu-flexbox a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #2a2a2a;
+    border-radius: 4px;
+}
+
+.menu-flexbox a:hover {
+    background-color: orange;
+    color: black;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    background-color: #2a2a2a;
+    padding: 10px;
+}
+
+.menu-grid a {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    background-color: #444444;
+    border-radius: 4px;
+}
+
+.menu-grid a:hover {
+    background-color: orange;
+    color: black;
+}

@@ -1,0 +1,59 @@
+/*
+     Las Cajas Flotantes
+    Octubre 2026, Antonio Morales
+*/
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.linea-negra {
+    background-color: #555555;
+    color: black;
+    height: 120px;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.contenedor-bolas {
+    width: 100%;
+    overflow: hidden;
+    padding: 40px 0;
+}
+
+.bola {
+    float: left;
+    width: 25%;
+    height: 250px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 250px;
+    font-size: 18px;
+    color: black;
+}
+
+.azul {
+    background-color: #3b59ff;
+}
+
+.amarilla {
+    background-color: #ffff70;
+}
+
+.roja {
+    background-color: #e63946;
+}
+
+.linea-verde {
+    clear: both;
+    background-color: #40ff70;
+    color: black;
+    height: 120px;
+    padding: 20px;
+    font-size: 20px;
+}
